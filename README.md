@@ -1,6 +1,6 @@
 # ReelShazam
 
-Recognise songs in sped-up, slowed and "slowed + reverb" short-video audio, and report the detected speed.
+Recognise songs in sped-up, slowed and slowed + reverb short-video audios, and report the detected speed.
 Built on the Shazam-style fingerprinting method as implemented in
 [abracadabra](https://github.com/notexactlyawe/abracadabra) (MIT licence, Cameron MacLeod).
 
